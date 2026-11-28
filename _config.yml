@@ -45,6 +45,10 @@ collections:
     title: GPT (LLM/AI)
     default_open: false
     output: true
+  06exec:
+    title: 재활루틴
+    default_open: false
+    output: true
   06health:
     title: 건강관리
     default_open: false
@@ -55,6 +59,10 @@ collections:
     output: true
   07contents:
     title: 리뷰 및 후기
+    default_open: false
+    output: true
+  07videoedit:
+    title: 동영상 편집 & 관리
     default_open: false
     output: true
   08posts:
