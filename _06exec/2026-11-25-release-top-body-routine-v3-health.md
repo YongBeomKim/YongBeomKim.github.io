@@ -179,7 +179,7 @@ tags:
 
 <figure class="align-center">
   <p style="text-align: center">
-    <img width="520px" src="{{site.baseurl}}/assets/health/glute-bridge-straching.jpeg">
+    <img width="520px" src="{{site.baseurl}}/assets/health/squart-only-body.jpg">
   <figcaption></figcaption>
   </p>
 </figure>
