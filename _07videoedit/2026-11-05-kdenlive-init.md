@@ -68,7 +68,10 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
 
 <br/>
 
-## TimeLine 에서 편집하기
+## [TimeLine Track 에서 편집하기](https://docs.kdenlive.org/en/user_interface/timeline.html)
+
+1. TimeLine 에 추가한 Clip 영상이 여러개 인 경우에는 `<-`, `->` 방향키를 누르면 영상간의 이동이 가능합니다.
+2. `Shift + ->` 와 `Shift + <-` 버튼을 클릭하면 1초씩 이동할 수 있습니다.
 
 `Project Bin` 의 영상 소스 Clip 들을 `Timeline` 으로 가져오면 본격적으로 3번째 화면인 `Project Monitor` 에 영상이 표시되는 것을 확인 가능합니다. `TimeLine` 에서는 해당 영상들의 앞부분, 뒷부분을 Masking 하고 일부만 삽입하거다, 영상의 분할 및 Effect 추가등의 작업이 가능합니다.
 
@@ -92,13 +95,6 @@ TimeLine 에 추가한 Clip 영상이 여러개 인 경우에는 `<-`, `->` 방�
 
 `Drag & Cut` 등의 편집을 완료한 뒤 `Fade IN / Fade Out` 의 효과를 쉽게 적용할 수 있습니다. 시작 Green Line 의 상단에 Cursor 를 이동하는 `녹색 Dot`, 끝 위치에는 `Red Dot` 이 표시됩니다. 해당 점을 아래와 같이 이동을 하면 `Fade In / Fade Out` 이 바로 적용됩니다.
 
-<figure class="align-center">
-  <p style="text-align: center">
-  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline_dot.jpg">
-  </p>
-  <figcaption></figcaption>
-</figure>
-
 `View` 메뉴의 `Effect / Composition Stack` 창을 활성화 하면 효과의 내용이 수치화된 창을 보실 수 있습니다. 해당 화면에서 Animation 효과를 `Cubic` 등으로 변경할 수 있습니다.
 
 <figure class="align-center">
@@ -108,7 +104,40 @@ TimeLine 에 추가한 Clip 영상이 여러개 인 경우에는 `<-`, `->` 방�
   <figcaption></figcaption>
 </figure>
 
+`TimeLine` 의 `Track` 갯수는 기본적으로 2개만 제공됩니다. video , Audio, Video+Audio 트랙을 추가하는 방법은 아무 1개의 Timeline Track 의 왼쪽에서 마우스 오른쪽 버튼을 클릭합니다. 해당 Sub Menu 에서 `Insert Track` 을 누르고 상세 설정을 추가하는 방법은 아래의 사진과 같습니다.
+
+이처럼 여러개의 Timeline Track 이 활성화 된 경우에는, 상단의 Track 이 최종화면에 Randering 되고 아래의 Track 들을 출력되지 않습니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_insert.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+Track Timeline 에서 사용자가 클릭한 TimeLine 까지 시작점, 끝점을 기준으로 삭제할 수 있습니다.
+1. `Shift + (` : 시작점 부터 자르기
+2. `Shift + )` : 종료점 까지 자르기
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_cut.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+이와같이 `Block 까지 자르기` 를 실행하면 빈 공간이 발생합니다. 비어있는 구간에서 `오른쪽 버튼` 을 클릭한 뒤, `Remove Space` 를 클릭하면 자동으로 영상의 빈 구간을 삭제 합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_cut_blank.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
 ---
+
+<br/>
 
 ## Clip Monitor
 
@@ -132,9 +161,36 @@ Layout 에서 2번째 화면인 `Clip Monitor` 에서도 앞의 Timeline 작업�
   <figcaption></figcaption>
 </figure>
 
---- 
+---
 
-09:47 - OverLay 영상편집
+<br/>
 
+## Insert Image
+정지된 Image 파일도 영상에 추가 가능합니다. Timeline Track 에 이미지를 추가하면 `5초` 의 영상으로 자동 추가됩니다. 추가된 영상의 Transform 효과를 주려면 Timeline 위의 `별표 (Favorite Effect)` 를 Click 해서 나오는 메뉴 중, Transform 을 더블클릭하면 오른쪽의 상세 설정 화면을 볼 수 있습니다.
 
-**<span style="color:orange">IT 현업개발자가, 별도의 광고료 없이 한빛미디어의 책만 제공받아서 작성한 서평입니다.</span>**
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_image.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+---
+
+<br/>
+
+## 장면전환
+1개의 Track 위에 바로 붙어있는 2개의 Clip 을 활성화 한 뒤, Timeline 바로 위의 `Mix Clips` 버튼을 활성화 합니다.
+
+추천하는 방법은 2번째 방식으로 2개의 영상을 겹쳐진 상태에서 상단의 영상 끝부분의 하단에 Cursor 를 위치 합니다. 해당 위치에 놓이면 `보라색 원`이 화면에 표시됩니다. 해당 버튼을 클릭하면 위의 영상과 아래의 영상간의 Transition 효과가 적용되고, Timeline 의 오른쪽에서 보다 상세한 설정이 가능합니다.
+
+2개의 영상이 겹쳐진 시간동안 Transition 시간이 적용되고, 효과만 변경하면 되는만큼 이 방식을 추천합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_transition.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+영상 12분 56초
