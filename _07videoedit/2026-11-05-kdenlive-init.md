@@ -14,16 +14,57 @@ Kdenlive 는 windows & MAC & Ubuntu 대부분의 환경에서 실행 가능한 O
 
 <br/>
 
-# Layout
+# QuicK Tutorial
 
-Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
+## Kdenlive Layout
+
+Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다. 
+1. 맨 왼쪽의 Project Bin 은 작업에 필요한 Clip 동영상 파일들을 관리하는 창 입니다.
+2. 가운데는 Clip 동영상을 확인하는 창 입니다.
+3. 맨 오른쪽은 효과들을 추가한 최종 동영상을 확인하는 창 입니다.
 
 <figure class="align-center">
   <p style="text-align: center">
-  <img width="820px" src="{{site.baseurl}}/assets/editing/gimp_init.jpg.jpg">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/gimp_init.jpg">
   </p>
-  <figcaption>Gimp 시작화면</figcaption>
+  <figcaption></figcaption>
 </figure>
+
+---
+
+## Project Setting
+
+프로젝트를 시작할 때 어떤 환경에서 (해당도, 프레임 수 등) 작업을 진행할지를 결정합니다. 아래의 화면은 작업 중의 내용으로 클립영상이 포함된 상대에서 작업환경을 변경하는 것은 추천하지 않습니다. 빈 화면에서 환경설정을 정의한 뒤 해당 프로젝트를 저장합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/gimp_setting.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+---
+
+## Loading Source (Clip Videos)
+
+영상편집에 사용할 Clip 영상 소스들을 가져 오는 방법 입니다. `Project Bin` 화면에서 관리용 폴더들을 정리한 뒤 작업에 활용할 동영상들을 `Drag & Drop` 형식으로 가져옵니다. `동영상 or 이미지 파일의 경로` 만 프로젝트에서 가져옵니다. 
+
+때문에 원본 파일들은 불러올때 그대로 존재를 해야 편집작업이 가능합니다. `Project Bin` 화면에서 영상 Clip 을 `더블클릭`하면 해당 영상의 속성을 확인 할 수 있습니다. 그리고 작업이 지속되면 `Kdenlive` 에서는 `Cache` 파일들이 쌓이게 됩니다.
+
+`Project Setting` 에서 해당 프로젝트 작업으로 생성된 부가적인 파일들을 확인하고 정리 할 수 있습니다.
+ 
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/gimp_clip_property.png">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+
+
+
+
+
 
 **<span style="color:orange">IT 현업개발자가, 별도의 광고료 없이 한빛미디어의 책만 제공받아서 작성한 서평입니다.</span>**
 
