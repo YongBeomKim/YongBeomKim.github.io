@@ -55,13 +55,43 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
  
 <figure class="align-center">
   <p style="text-align: center">
-  <img width="820px" src="{{site.baseurl}}/assets/editing/gimp_clip_property.png">
+  <img width="520px" src="{{site.baseurl}}/assets/editing/gimp_clip_property.png">
   </p>
   <figcaption></figcaption>
 </figure>
 
+---
 
+## TimeLine 에서 편집하기
 
+`Project Bin` 의 영상 소스 Clip 들을 `Timeline` 으로 가져오면 본격적으로 3번째 화면인 `Project Monitor` 에 영상이 표시되는 것을 확인 가능합니다.
+
+`TimeLine` 에서는 해당 영상들의 앞부분, 뒷부분을 Masking 하고 일부만 삽입하거다, 영상의 분할 및 Effect 추가등의 작업이 가능합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline.png">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+영상의 앞부분에 Cursor 를 이동하면 <span style="color:darkgreen">녹색</span>, 영상의 맨 뒷부분에 Cursor 를 이동하면 <span style="color:red">빨간색</span> 라인이 표시됩니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline_line.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+`Drag & Cut` 등의 편집을 완료한 뒤 `Fade IN / Fade Out` 의 효과를 쉽게 적용할 수 있습니다. 시작 Green Line 의 상단에 Cursor 를 이동하는 `녹색 Dot`, 끝 위치에는 `Red Dot` 이 표시됩니다. 해당 점을 아래와 같이 이동을 하면 이동한 구간동안에 `Fade In / Fade Out` 이 적용됩니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline_dot.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
 
 
 
