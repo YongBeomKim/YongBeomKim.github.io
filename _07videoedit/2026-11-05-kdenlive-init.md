@@ -32,6 +32,8 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
 
 ---
 
+<br/>
+
 ## Project Setting
 
 프로젝트를 시작할 때 어떤 환경에서 (해당도, 프레임 수 등) 작업을 진행할지를 결정합니다. 아래의 화면은 작업 중의 내용으로 클립영상이 포함된 상대에서 작업환경을 변경하는 것은 추천하지 않습니다. 빈 화면에서 환경설정을 정의한 뒤 해당 프로젝트를 저장합니다.
@@ -44,6 +46,8 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
 </figure>
 
 ---
+
+<br/>
 
 ## Loading Source (Clip Videos)
 
@@ -62,11 +66,13 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
 
 ---
 
+<br/>
+
 ## TimeLine 에서 편집하기
 
-`Project Bin` 의 영상 소스 Clip 들을 `Timeline` 으로 가져오면 본격적으로 3번째 화면인 `Project Monitor` 에 영상이 표시되는 것을 확인 가능합니다.
+`Project Bin` 의 영상 소스 Clip 들을 `Timeline` 으로 가져오면 본격적으로 3번째 화면인 `Project Monitor` 에 영상이 표시되는 것을 확인 가능합니다. `TimeLine` 에서는 해당 영상들의 앞부분, 뒷부분을 Masking 하고 일부만 삽입하거다, 영상의 분할 및 Effect 추가등의 작업이 가능합니다.
 
-`TimeLine` 에서는 해당 영상들의 앞부분, 뒷부분을 Masking 하고 일부만 삽입하거다, 영상의 분할 및 Effect 추가등의 작업이 가능합니다.
+TimeLine 에 추가한 Clip 영상이 여러개 인 경우에는 `<-`, `->` 방향키를 누르면 영상간의 이동이 가능합니다.
 
 <figure class="align-center">
   <p style="text-align: center">
@@ -84,7 +90,7 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
   <figcaption></figcaption>
 </figure>
 
-`Drag & Cut` 등의 편집을 완료한 뒤 `Fade IN / Fade Out` 의 효과를 쉽게 적용할 수 있습니다. 시작 Green Line 의 상단에 Cursor 를 이동하는 `녹색 Dot`, 끝 위치에는 `Red Dot` 이 표시됩니다. 해당 점을 아래와 같이 이동을 하면 이동한 구간동안에 `Fade In / Fade Out` 이 적용됩니다.
+`Drag & Cut` 등의 편집을 완료한 뒤 `Fade IN / Fade Out` 의 효과를 쉽게 적용할 수 있습니다. 시작 Green Line 의 상단에 Cursor 를 이동하는 `녹색 Dot`, 끝 위치에는 `Red Dot` 이 표시됩니다. 해당 점을 아래와 같이 이동을 하면 `Fade In / Fade Out` 이 바로 적용됩니다.
 
 <figure class="align-center">
   <p style="text-align: center">
@@ -93,8 +99,42 @@ Kdenlive 를 실행하면 다음과 같은 화면을 볼 수 있습니다.
   <figcaption></figcaption>
 </figure>
 
+`View` 메뉴의 `Effect / Composition Stack` 창을 활성화 하면 효과의 내용이 수치화된 창을 보실 수 있습니다. 해당 화면에서 Animation 효과를 `Cubic` 등으로 변경할 수 있습니다.
 
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline_fade_effect.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+---
+
+## Clip Monitor
+
+Layout 에서 2번째 화면인 `Clip Monitor` 에서도 앞의 Timeline 작업을 유용하게 할 수 있습니다. `Clip Monitor` 화면에서 필요한 Timeline 에서 `I` 버튼과 `O` 버튼을 눌러서 시작과 끝부분을 Marking 한 뒤 불러오면 Block 을 지정한 구간의 영상만 Timeline 에 추가되는 것을 볼 수 있습니다. 
+
+이렇게 `Block` 이 특정된 영상은, 원본 Clip 영상의 `>` 버튼을 클릭하면 원본 영상 옆에 목록으로 정리되어 있는 것을 확인할 수 있습니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline-window.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+`Project Bin` 에는 `TimeLine` 에 활용중인 영상중 , 영상(필름) 과 오디오(스피커) 가 모두 활용중인지, 아니면 하나만 사용중인지 표시가 되어있다. Clip 영상의 video , Audio 중 하나를 삭제하려는 경우에는 `Ungroup Clip` 을 선택한 뒤 삭제를 진행합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_timeline-ungroup.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+--- 
+
+09:47 - OverLay 영상편집
 
 
 **<span style="color:orange">IT 현업개발자가, 별도의 광고료 없이 한빛미디어의 책만 제공받아서 작성한 서평입니다.</span>**
-
