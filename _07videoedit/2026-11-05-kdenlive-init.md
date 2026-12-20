@@ -193,4 +193,53 @@ Layout 에서 2번째 화면인 `Clip Monitor` 에서도 앞의 Timeline 작업�
   <figcaption></figcaption>
 </figure>
 
+---
+
+<br/>
+
+## Title 레이어 추가
+
+`Project Bin` 의 폴더에서 `Effect` 효과를 추가할 Clip 들을 보관할 폴더를 생성합니다. 아래의 사진은 2개의 장면을 위 아래로 이어붙인 것으로, 상단을 보면 `Title Clip` 을 생성하는 창을 활성화 함으로써 영상위에 텍스트를 붙여놓을 수 있습니다. 예시에서는 `title/` 폴더를 생성한 뒤, 해당 폴더를 선택한 상태에서 `Title Clip` 을 생성하였습니다.
+
+생성한 `Title Clip` 은 정지된 이미지와 동일한 `5 sec` 타임라인을 갖고 있습니다. 해당 Clip 을 작업용 `Timeline` 으로 이동한 뒤 앞에서 활용한 길이의 변경 및 효과적용이 가능합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_title.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+---
+
+<br/>
+
+## Space Tool
+
+Track 의 갯수가 많아지면서 timeline 을 기준으로 작업중인 모든 Track 의 Clip 을 한꺼번에 선택하고 이동하는 작업을 필요로 합니다. 이러한 경우 Timeline 의 `Space Tool` 버튼을 활성화 합니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_space.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+---
+
+<br/>
+
+## Clip Speed
+
+영상 클립의 재생속도를 다르게 지정하고 싶은 경우에는 timeline Track 에서 `마우스 오른쪽 버튼` 을 클릭하고 `Clip Speed` 를 눌러서 원하는 속도로 변경을 하면 됩니다.
+
+<figure class="align-center">
+  <p style="text-align: center">
+  <img width="820px" src="{{site.baseurl}}/assets/editing/kdenlive_track_speed.jpg">
+  </p>
+  <figcaption></figcaption>
+</figure>
+
+
+
 영상 12분 56초
